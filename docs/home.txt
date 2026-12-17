@@ -1,2 +1,2 @@
-title: 'AgriCarnet'
+title: 'Shop'
 button: 'Save'
