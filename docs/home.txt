@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 title: 'Market'
+=======
+title: 'Shop'
+>>>>>>> feature/button
 button: 'Save'
